@@ -17,7 +17,7 @@ Use a Breadboard of something, no need to solder.
     * Open the MPUTeapot 'sketch' in processing & run it, it will be located like this: C:\Program Files (x86)\Arduino\libraries\MPU6050\examples\MPU6050_DMP6\Processing\MPUTeapot\MPUTeapot.pde
     * You should have a plane thing now!
 
-5. I don't really get how the MATLAB demo works, but if you get the first one working, then try to work it out from the video.
+5. I don't really get how the MATLAB demo works, but if you get the first one working, then try to work it out from the video because it looks super duper useful and equally complicated.
 
 
 
